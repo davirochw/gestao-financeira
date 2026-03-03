@@ -1,0 +1,25 @@
+# Arquivos e diretórios ignorados pelo Git
+
+# ===== .NET Backend =====
+GastosResidenciais.API/bin/
+GastosResidenciais.API/obj/
+GastosResidenciais.API/*.db
+GastosResidenciais.API/*.db-shm
+GastosResidenciais.API/*.db-wal
+GastosResidenciais.API/appsettings.Development.json
+
+# ===== Node / Frontend =====
+gastos-residenciais-web/node_modules/
+gastos-residenciais-web/dist/
+gastos-residenciais-web/.env
+gastos-residenciais-web/.env.local
+
+# ===== IDEs =====
+.vs/
+.vscode/
+*.user
+.idea/
+
+# ===== Sistema Operacional =====
+.DS_Store
+Thumbs.db
